@@ -1,0 +1,19 @@
+- [tender](https://github.com/jacoborus/tender.vim) - A 24bit colorscheme for Vim, Airline and Lightline
+- [lightline](https://github.com/itchyny/lightline.vim) - A light and configurable statusline/tabline plugin for Vim
+- [NERDTree](https://github.com/scrooloose/nerdtree) - A tree explorer plugin for Vim
+- [fzf](https://github.com/junegunn/fzf.vim) - A command-line fuzzy finder for Vim
+- [ALE](https://github.com/w0rp/ale) - Asynchronous Lint Engine
+- [polyglot](https://github.com/sheerun/vim-polyglot) - A solid language pack for Vim
+- [ncm2](https://github.com/ncm2/ncm2) - Completion framework for Neovim
+- [gutentags](https://github.com/ludovicchabant/vim-gutentags) - A Vim plugin that manages your tag files
+- [signify](https://github.com/mhinz/vim-signify) - Show a diff using Vim its sign column
+- [tcomment](https://github.com/tomtom/tcomment_vim) - Comment vim-plugin
+- [fugitive](https://github.com/tpope/vim-fugitive) - A git wrapper vim-plugin
+- [rhubarb](https://github.com/tpope/vim-rhubarb) - GitHub extension for fugitive.vim
+- [rails](https://github.com/tpope/vim-rails) - Ruby on Rails power tools
+- [surround](https://github.com/tpope/vim-surround) - Quoting/parenthesizing made simple
+- [repeat](https://github.com/tpope/vim-repeat) - Enable repeating supported plugin maps with "."
+- [endwise](https://github.com/tpope/vim-endwise) - Wisely add "end" in Ruby
+- [targets](https://github.com/wellle/targets.vim) - Plugin that provides additional text objects
+- [vim-sneak](https://github.com/justinmk/vim-sneak) - The missing motion for Vim
+- [vim-gtfo](https://github.com/justinmk/vim-gtfo) - Go to terminal or file manager
