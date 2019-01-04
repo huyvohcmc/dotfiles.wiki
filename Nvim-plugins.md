@@ -4,7 +4,7 @@
 - [fzf](https://github.com/junegunn/fzf.vim) - A command-line fuzzy finder for Vim
 - [ALE](https://github.com/w0rp/ale) - Asynchronous Lint Engine
 - [polyglot](https://github.com/sheerun/vim-polyglot) - A solid language pack for Vim
-- [ncm2](https://github.com/ncm2/ncm2) - Completion framework for Neovim
+- [coc.nvim](https://github.com/neoclide/coc.nvim) - Complete engine and Language Server support for neovim & vim
 - [gutentags](https://github.com/ludovicchabant/vim-gutentags) - A Vim plugin that manages your tag files
 - [signify](https://github.com/mhinz/vim-signify) - Show a diff using Vim its sign column
 - [tcomment](https://github.com/tomtom/tcomment_vim) - Comment vim-plugin
