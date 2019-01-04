@@ -17,3 +17,4 @@
 - [targets](https://github.com/wellle/targets.vim) - Plugin that provides additional text objects
 - [vim-sneak](https://github.com/justinmk/vim-sneak) - The missing motion for Vim
 - [vim-gtfo](https://github.com/justinmk/vim-gtfo) - Go to terminal or file manager
+- [vim-closer](https://github.com/rstacruz/vim-closer) - Closes brackets only when you press Enter
