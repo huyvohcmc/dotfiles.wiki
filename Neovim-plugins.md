@@ -1,7 +1,7 @@
 - [vim-sneak](https://github.com/justinmk/vim-sneak) - The missing motion for Vim
 - [vim-gtfo](https://github.com/justinmk/vim-gtfo) - Go to terminal or file manager
 - [lightline](https://github.com/itchyny/lightline.vim) - A light and configurable statusline/tabline plugin for Vim
-- [tender](https://github.com/jacoborus/tender.vim) - A 24bit colorscheme for Vim, Airline and Lightline
+- [atlas](https://github.com/jacoborus/tender.vim) - Colorful theme for colorful souls
 - [fzf](https://github.com/junegunn/fzf.vim) - A command-line fuzzy finder for Vim
 - [gutentags](https://github.com/ludovicchabant/vim-gutentags) - A Vim plugin that manages your tag files
 - [signify](https://github.com/mhinz/vim-signify) - Show a diff using Vim its sign column
