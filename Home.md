@@ -1,3 +1,1 @@
-Welcome to the dotfiles wiki!
-
-![](https://user-images.githubusercontent.com/17645203/80581688-b3a52380-8a37-11ea-9841-4622c3c5cca0.png)
+![screenshot](https://user-images.githubusercontent.com/17645203/84102699-60ad8b80-aa3b-11ea-888b-fa79badde7e3.png)
